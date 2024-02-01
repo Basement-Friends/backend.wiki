@@ -1,1 +1,1 @@
-This repository is part of the Basement Friends App, which was originaly developed for a university class. It contains the backend which is a REST API developed with Java Spring Boot technology.
+This repository is part of the Basement Friends App, originally created for a university project. It includes the backend, which is a REST API built with Java Spring Boot and uses MongoDB as its database.
